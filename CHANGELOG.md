@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased / docs
+- README: centered logo and bilingual (EN/ES) one-line pitch under the banner; real shields.io badges (license, Python, platform, price, dependencies, status, latest release incl. pre-releases, stars) replacing the plain-text badge row; no CI/build/coverage badges.
+- README: prominent Download / Descargar button (links to the latest release page), quick-install line, "Why you will like it" bullets, star-the-repo line with pointers to ROADMAP.md and issues, and a short bilingual Download section (3 steps; one-command build for the single-file `.pyz`). All existing honesty caveats and technical content are unchanged. Donation placeholder sections are unchanged (no donation links added).
+- `assets/social-preview.svg` (1280x640): hand-written dark social card using the original logo. No PNG was rendered (no SVG renderer in the authoring sandbox); GitHub's social-preview upload needs a PNG/JPG, so export one before uploading.
+- No code changes and no version bump. No real screenshots were added; the images remain labelled illustrative mockups.
+
 ## 0.2.0 — unreleased (part 2b: branding and README visuals)
 - Original branding (no Valve/Steam artwork or trademarks): `assets/logo.svg` (light backgrounds), `assets/logo-dark.svg` (dark backgrounds), `assets/banner.svg` (EN/ES). Plain SVG, system font stack, no external fonts or images.
 - `scripts/make_mockups.py` (stdlib only, deterministic) generates illustrative SVG mockups in `docs/images/` (main screen, quarantine confirmation, Restore tab; English and Spanish). They reuse the GUI palette, icon shapes and i18n labels, use invented example data and are labelled "illustrative mockup, not a real screenshot". They are NOT screenshots.
