@@ -5,18 +5,63 @@
 </p>
 
 <p align="center">
-  <code>License: MIT</code> ·
-  <code>Python 3.8+</code> ·
-  <code>Dependencies: none (stdlib only)</code> ·
-  <code>Network: none</code> ·
-  <code>Telemetry: none</code> ·
-  <code>Price: free</code> ·
-  <code>Status: 0.2.0 unreleased (alpha)</code>
+  <img src="assets/logo.svg" alt="Steam Library Cleaner logo (original artwork) / Logotipo de Steam Library Cleaner (obra original)" width="96" height="96">
+</p>
+
+<p align="center">
+  <b>Find and safely quarantine the leftovers Steam never deletes.</b><br>
+  <b>Encuentra y pon en cuarentena, sin riesgo, los restos que Steam nunca borra.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lordciber12/steam-library-cleaner/releases/latest"><img src="https://img.shields.io/badge/Download-latest%20release-3fb950?style=for-the-badge&logo=github" alt="Download latest release / Descargar la última versión"></a>
+</p>
+
+<p align="center">
+  <b>Quick install / Instalación rápida</b> (Python 3.8+, <code>git</code>)<br>
+  <code>pip install git+https://github.com/lordciber12/steam-library-cleaner.git</code><br>
+  then / luego: <code>slc-gui</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lordciber12/steam-library-cleaner/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-3fb950" alt="License: MIT"></a> 
+  <img src="https://img.shields.io/badge/python-3.8%2B-3776ab?logo=python&logoColor=white" alt="Python 3.8+"> 
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-1a9fff" alt="Platform: Windows | Linux"> 
+  <img src="https://img.shields.io/badge/price-free-19c3a0" alt="Price: free"> 
+  <img src="https://img.shields.io/badge/dependencies-none-19c3a0" alt="Dependencies: none"> 
+  <img src="https://img.shields.io/badge/status-alpha-ffb547" alt="Status: alpha"> 
+  <a href="https://github.com/lordciber12/steam-library-cleaner/releases"><img src="https://img.shields.io/github/v/release/lordciber12/steam-library-cleaner?include_prereleases" alt="Latest release (including pre-releases)"></a> 
+  <a href="https://github.com/lordciber12/steam-library-cleaner/stargazers"><img src="https://img.shields.io/github/stars/lordciber12/steam-library-cleaner?style=social" alt="GitHub stars"></a>
 </p>
 
 <p align="center"><a href="#español">Español</a> · <a href="#english">English</a></p>
 
 > **Estado / Status:** v0.2.0 sin publicar (CORE + CLI + GUI). Probado solo con árboles sintéticos en un sandbox Linux; **no** probado en Windows real ni con Steam/Proton reales; el CI no se ha ejecutado. Proyecto **no oficial, sin relación con Valve**. / v0.2.0 unreleased (CORE + CLI + GUI). Tested only on synthetic trees in a Linux sandbox; **not** on real Windows, **not** with real Steam/Proton; CI has not run. **Unofficial project, not affiliated with Valve.**
+
+**Proyecto no oficial, sin relación con Valve. / Unofficial project, not affiliated with Valve.**
+
+⭐ **Si te ahorra espacio, dale una estrella al repositorio: ayuda a que más gente lo encuentre.** Ideas y errores: [ROADMAP.md](ROADMAP.md) · [Issues](https://github.com/lordciber12/steam-library-cleaner/issues).<br>
+⭐ **If it frees up space for you, star the repo: it helps other people find it.** Ideas and bugs: [ROADMAP.md](ROADMAP.md) · [Issues](https://github.com/lordciber12/steam-library-cleaner/issues).
+
+## Por qué te va a gustar / Why you will like it
+
+- 🎮 **GUI oscura estilo gaming con barras de GB.** / **Dark gaming-style GUI with GB bars.**
+- 🛡️ **No se borra nada nunca: cuarentena restaurable.** / **Nothing is ever deleted: restorable quarantine.**
+- 🔒 **Sin red ni telemetría; solo biblioteca estándar de Python.** / **No network, no telemetry; Python standard library only.**
+- 🌍 **Español e inglés.** / **Spanish and English.**
+
+## Descargar / Download
+
+> Si todavía no hay ninguna versión publicada en la página de *Releases*, usa «Instalación rápida» o el archivo único de abajo. / If no release is published on the *Releases* page yet, use "Quick install" or the single file below.
+
+1. **Descarga / Download:** pulsa el botón verde de arriba (*Releases*) o usa `pip install git+https://github.com/lordciber12/steam-library-cleaner.git`. / Click the green button above (*Releases*) or use `pip install git+https://github.com/lordciber12/steam-library-cleaner.git`.
+2. **Ejecuta / Run:** `slc-gui` (ventana) o `slc` (consola). Requiere Python 3.8+; la GUI necesita `tkinter`. / `slc-gui` (window) or `slc` (console). Needs Python 3.8+; the GUI needs `tkinter`.
+3. **Revisa primero el informe / Review the report first:** el escaneo solo informa; no se borra nada y todo lo movido se puede restaurar. / scanning only reports; nothing is deleted and everything moved can be restored.
+
+**Archivo único (`.pyz`) / Single file (`.pyz`):** no hay ninguno publicado todavía; se genera con un comando desde un clon. / none is published yet; build it with one command from a clone:
+```bash
+python scripts/build_zipapp.py   # -> dist/steam-library-cleaner.pyz  (python dist/steam-library-cleaner.pyz --version)
+```
 
 ---
 

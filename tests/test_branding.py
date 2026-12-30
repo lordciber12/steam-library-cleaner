@@ -30,7 +30,7 @@ def svg_files():
 
 class SvgTests(unittest.TestCase):
     def test_expected_files_exist(self):
-        for rel in ("assets/logo.svg", "assets/logo-dark.svg", "assets/banner.svg"):
+        for rel in ("assets/logo.svg", "assets/logo-dark.svg", "assets/banner.svg", "assets/social-preview.svg"):
             self.assertTrue(os.path.isfile(os.path.join(ROOT, rel)), rel)
         for kind in ("main", "quarantine", "restore"):
             for lang in ("en", "es"):
