@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased / docs
+- README: replaced the donation placeholder with a bilingual (ES/EN) optional Support section with a PayPal donate button; Ko-fi and GitHub Sponsors are listed as "coming soon" without links. No code changes.
 - README: centered logo and bilingual (EN/ES) one-line pitch under the banner; real shields.io badges (license, Python, platform, price, dependencies, status, latest release incl. pre-releases, stars) replacing the plain-text badge row; no CI/build/coverage badges.
 - README: prominent Download / Descargar button (links to the latest release page), quick-install line, "Why you will like it" bullets, star-the-repo line with pointers to ROADMAP.md and issues, and a short bilingual Download section (3 steps; one-command build for the single-file `.pyz`). All existing honesty caveats and technical content are unchanged. Donation placeholder sections are unchanged (no donation links added).
 - `assets/social-preview.svg` (1280x640): hand-written dark social card using the original logo. No PNG was rendered (no SVG renderer in the authoring sandbox); GitHub's social-preview upload needs a PNG/JPG, so export one before uploading.

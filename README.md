@@ -155,7 +155,11 @@ Probado únicamente con árboles de Steam sintéticos en un sandbox Linux. **No*
 `python -m unittest discover -s tests -v` — regenerar recursos: `python scripts/make_assets.py` (icono PNG) y `python scripts/make_mockups.py` (mockups SVG); ambos solo usan la biblioteca estándar. Más detalles en [CONTRIBUTING.md](CONTRIBUTING.md) y [docs/how-it-works.md](docs/how-it-works.md).
 
 ### Apoya el proyecto
-Marcador de posición: el propietario podrá añadir aquí un enlace de donación más adelante. Todo lo de este repositorio es gratuito; no se cobra nada. La hoja de ruta ("Pro") es solo texto: ver [ROADMAP.md](ROADMAP.md).
+Este proyecto es gratuito y de código abierto, y seguirá siéndolo. Si te ha resultado útil y te apetece, puedes invitarme a un café; es totalmente opcional y no hay ninguna presión. ¡Un uso, una estrella o un aviso de error también ayudan mucho! Las donaciones no dan acceso a nada extra ni prometen ingresos ni funciones futuras. La hoja de ruta ("Pro") es solo texto: ver [ROADMAP.md](ROADMAP.md).
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD)
+
+Ko-fi / GitHub Sponsors: coming soon / proximamente
 
 ---
 
@@ -249,7 +253,11 @@ Tested only on synthetic Steam trees in a Linux sandbox. **Not** tested on real 
 `python -m unittest discover -s tests -v` — regenerate assets: `python scripts/make_assets.py` (PNG icon) and `python scripts/make_mockups.py` (SVG mockups); both are stdlib only. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/how-it-works.md](docs/how-it-works.md).
 
 ### Support the project
-Placeholder: the owner may add a donation link here later. Everything in this repository is free; nothing is charged. The "Pro" roadmap is text only: see [ROADMAP.md](ROADMAP.md).
+This project is free and open source, and it will stay that way. If it saved you some time and you feel like it, you can buy me a coffee. It is entirely optional and there is no pressure at all. Using it, starring it or reporting a bug helps a lot too! Donations unlock nothing extra and promise no income or future features. The "Pro" roadmap is text only: see [ROADMAP.md](ROADMAP.md).
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD)
+
+Ko-fi / GitHub Sponsors: coming soon / proximamente
 
 ---
 MIT License — Copyright (c) 2026 Anthony Atencio / Elementx Corporation
