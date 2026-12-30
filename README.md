@@ -22,7 +22,7 @@ PYTHONPATH=src python -m steam_library_cleaner --help
 # o un único archivo ejecutable
 python scripts/build_zipapp.py && python dist/steam-library-cleaner.pyz --version
 ```
-Comandos instalados: `steam-library-cleaner` y `slc`.
+Comandos instalados: `steam-library-cleaner`, `slc` y `slc-gui`.
 
 ### Uso
 ```bash
@@ -53,13 +53,24 @@ Códigos de salida: 0 correcto, 1 error, 2 uso incorrecto, 3 rechazado (Steam en
 - **Datos personales:** solo se leen `libraryfolders.vdf` y `appmanifest_*.acf`. Nunca `config.vdf`, `loginusers.vdf`, `ssfn*` ni `userdata/`. Sin red ni telemetría. Ver [SECURITY.md](SECURITY.md).
 
 ### Lo que NO hace
-No borra definitivamente, no desinstala juegos, no toca partidas guardadas/`userdata`, no lee credenciales, no usa la red, no modifica manifiestos de Steam, no tiene interfaz gráfica todavía (planificada, ver [ROADMAP.md](ROADMAP.md)).
+No borra definitivamente, no desinstala juegos, no toca partidas guardadas/`userdata`, no lee credenciales, no usa la red, no modifica manifiestos de Steam, la interfaz gráfica es nueva y está poco probada (ver «GUI»).
 
 ### Preguntas frecuentes
 - **¿Puedo perder partidas guardadas?** Los prefijos de Proton (`compatdata`) de juegos desinstalados pueden contener partidas guardadas locales de ese juego. Por eso es cuarentena y no borrado: revisa el informe y restaura si hace falta. Las partidas de Steam Cloud no se tocan.
 - **¿Por qué una carpeta aparece como «sobrante» si es un juego mío?** Una carpeta en `common` que ningún `appmanifest` referencia (p. ej. copiada a mano). Confianza media: revísala.
 - **¿Y si el manifiesto apunta a una carpeta que no existe?** Solo se informa; nunca se mueve nada.
 - **¿Funciona con Flatpak/Snap?** Busca en las rutas habituales de Linux (incluidas Flatpak y Snap); usa `--steam-root` si la tuya es distinta.
+
+### GUI
+Interfaz gráfica oscura (solo `tkinter`, sin dependencias, sin imágenes, sin red): tarjeta con el total recuperable en GB (contador animado), una fila por hallazgo con icono, barra de GB relativa al mayor, insignia de confianza y casilla; botones *Escanear* y *Mover selección a cuarentena* (con un diálogo que dice que es reversible y que no se borra nada), pestaña *Restaurar* y botón EN/ES.
+```bash
+slc --gui                 # o: steam-library-cleaner --gui
+slc-gui                   # comando instalado
+python -m steam_library_cleaner.gui
+slc-gui --no-animations   # o SLC_NO_ANIMATIONS=1
+```
+Acepta `--steam-root`, `--library`, `--quarantine-dir` y `--lang`. Las casillas de confianza baja empiezan **desmarcadas**; los hallazgos que requieren `--force` quedan bloqueados salvo que marques «Forzar». Mismas reglas de seguridad que la CLI: solo cuarentena (nunca borra), validación de rutas y rechazo si Steam está en ejecución (salvo «Forzar»). Si falta `tkinter` (en Debian/Ubuntu: paquete `python3-tk`) se muestra un mensaje claro y la CLI sigue funcionando.
+**Límites honestos:** la GUI **no** se ha verificado en Windows real ni con Steam real; solo con árboles sintéticos en Linux (pruebas unitarias del controlador y una prueba de humo bajo un servidor X virtual). El aspecto visual no se ha revisado en pantallas/escalados reales. Logotipo, capturas y mockups llegarán en una entrega posterior.
 
 ### Limitaciones honestas
 Probado únicamente con árboles de Steam sintéticos en un sandbox Linux. **No** se ha probado en Windows real (registro, `tasklist`) ni con Steam/Proton reales. El CI (plantilla en `ci/github-workflows/tests.yml`) no se ha ejecutado. La instalación con `pip` desde `pyproject.toml` no se ha verificado en esta entrega. Empieza siempre con el informe y haz copia de lo importante.
@@ -119,13 +130,24 @@ Exit codes: 0 ok, 1 error, 2 usage error, 3 refused (Steam running, not confirme
 - **Personal data:** only `libraryfolders.vdf` and `appmanifest_*.acf` are read. Never `config.vdf`, `loginusers.vdf`, `ssfn*` or `userdata/`. No network, no telemetry. See [SECURITY.md](SECURITY.md).
 
 ### What it does NOT do
-It does not delete permanently, uninstall games, touch save games/`userdata`, read credentials, use the network, modify Steam manifests, and it has no GUI yet (planned, see [ROADMAP.md](ROADMAP.md)).
+It does not delete permanently, uninstall games, touch save games/`userdata`, read credentials, use the network, modify Steam manifests, and the GUI is new and lightly tested (see "GUI").
 
 ### FAQ
 - **Can I lose save games?** Proton prefixes (`compatdata`) of uninstalled games may hold local saves for that game. That is why this is a quarantine, not a delete: review the report and restore if needed. Steam Cloud saves are not touched.
 - **Why is a folder listed as "leftover" when it is my game?** It is a folder in `common` that no `appmanifest` references (e.g. copied by hand). Medium confidence: review it.
 - **What if a manifest points to a missing folder?** Informational only; nothing is ever moved.
 - **Flatpak/Snap?** Common Linux locations (including Flatpak and Snap) are searched; use `--steam-root` for anything else.
+
+### GUI
+Dark, gaming-style graphical interface (`tkinter` only: no dependencies, no image files, no network): a hero card with the total reclaimable GB (animated count-up), one row per finding with an icon, a GB bar relative to the largest finding, a confidence badge and a checkbox; *Scan* and *Move selected to quarantine* buttons (with a dialog saying it is reversible and nothing is deleted), a *Restore* tab and an EN/ES toggle.
+```bash
+slc --gui                 # or: steam-library-cleaner --gui
+slc-gui                   # installed command
+python -m steam_library_cleaner.gui
+slc-gui --no-animations   # or SLC_NO_ANIMATIONS=1
+```
+It accepts `--steam-root`, `--library`, `--quarantine-dir` and `--lang`. Low-confidence rows start **unchecked**; findings that need `--force` are locked unless you tick "Force". Same safety rules as the CLI: quarantine only (never deletes), path validation, and refusal while Steam is running (unless "Force"). If `tkinter` is missing (Debian/Ubuntu: the `python3-tk` package) a clear message is shown and the CLI keeps working.
+**Honest limits:** the GUI has **not** been verified on real Windows or with real Steam; only on synthetic trees on Linux (controller unit tests and a smoke test under a virtual X server). The visual look has not been reviewed on real screens/scaling. Logo, screenshots and mockups come in a later release.
 
 ### Honest limitations
 Tested only on synthetic Steam trees in a Linux sandbox. **Not** tested on real Windows (registry, `tasklist`) or with real Steam/Proton. CI (template in `ci/github-workflows/tests.yml`) has not run. Installing via `pip` from `pyproject.toml` was not verified in this delivery. Start with the report and back up anything important.

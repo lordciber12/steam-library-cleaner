@@ -23,6 +23,7 @@ dependencies = []
 [project.scripts]
 steam-library-cleaner = "steam_library_cleaner.cli:main"
 slc = "steam_library_cleaner.cli:main"
+slc-gui = "steam_library_cleaner.gui:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
