@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 772" width="980" height="772" role="img" aria-labelledby="t" font-family="'Segoe UI', Cantarell, 'DejaVu Sans', Helvetica, Arial, sans-serif">
+<title id="t">Illustrative mockup of the quarantine confirmation dialog</title>
+<rect width="980" height="772" rx="12" fill="#0b1220"/>
+<rect x="0.5" y="0.5" width="979" height="771" rx="12" fill="none" stroke="#1f2d4a"/>
+<rect width="980" height="32" rx="12" fill="#111a2e"/>
+<rect y="20" width="980" height="12" fill="#111a2e"/>
+<circle cx="20" cy="16" r="6" fill="#ff4d6a"/><circle cx="40" cy="16" r="6" fill="#ffb547"/><circle cx="60" cy="16" r="6" fill="#19f0c3"/>
+<text x="490" y="16" font-size="13" fill="#8a9bb8" text-anchor="middle" dominant-baseline="central">Steam Library Cleaner</text>
+<g transform="translate(0 32)">
+<rect x="24" y="18" width="40" height="40" rx="12" fill="#17233d" stroke="#1a9fff" stroke-width="1"/>
+<path d="M51.2 29.3 A12 12 0 1 1 34.8 29.3" fill="none" stroke="#19f0c3" stroke-width="4"/>
+<polygon points="48,28 56,28 56,36" fill="#19f0c3"/>
+<text x="78" y="31" font-size="24" fill="#e6edf7" dominant-baseline="central" font-weight="700">Steam Library Cleaner</text>
+<text x="78" y="53" font-size="12" fill="#8a9bb8" dominant-baseline="central">Reclaim space safely. Nothing is ever deleted.</text>
+<rect x="905" y="19" width="52" height="32" rx="10" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<text x="931" y="35" font-size="13" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">ES</text>
+<rect x="777" y="17" width="118" height="36" rx="10" fill="#0b1220" stroke="#0b1220" stroke-width="1"/>
+<text x="836" y="35" font-size="13" fill="#8a9bb8" dominant-baseline="central" font-weight="700" text-anchor="middle">Restore</text>
+<rect x="649" y="17" width="118" height="36" rx="10" fill="#0b1220" stroke="#0b1220" stroke-width="1"/>
+<text x="708" y="35" font-size="13" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">Clean</text>
+<rect x="672" y="51" width="72" height="2" fill="#19f0c3"/>
+<rect x="24" y="78" width="932" height="146" rx="18" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<rect x="24" y="78" width="6" height="146" rx="3" fill="#19f0c3"/>
+<text x="54" y="106" font-size="12" fill="#19f0c3" dominant-baseline="central" font-weight="700">RECLAIMABLE</text>
+<text x="54" y="160" fill="#e6edf7" dominant-baseline="central"><tspan font-size="58" font-weight="700">47.80</tspan><tspan font-size="20" font-weight="700" fill="#19f0c3" dx="10" dy="10">GB</tspan></text>
+<text x="930" y="116" font-size="15" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="end">4 selected · 41.00 GB</text>
+<text x="930" y="142" font-size="13" fill="#8a9bb8" dominant-baseline="central" text-anchor="end">5 finding(s) in 2 librar(ies)</text>
+<rect x="54" y="206" width="876" height="4" fill="#0d1527"/>
+<rect x="54" y="206" width="876" height="4" fill="#1a9fff"/>
+<rect x="23" y="237" width="118" height="28" rx="10" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<text x="82" y="251" font-size="12" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">Recommended</text>
+<rect x="149" y="237" width="68" height="28" rx="10" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<text x="183" y="251" font-size="12" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">All</text>
+<rect x="225" y="237" width="78" height="28" rx="10" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<text x="264" y="251" font-size="12" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">None</text>
+<text x="318" y="251" font-size="12" fill="#8a9bb8" dominant-baseline="central">Sort:</text>
+<rect x="363" y="237" width="78" height="28" rx="10" fill="#0b1220" stroke="#0b1220" stroke-width="1"/>
+<text x="402" y="251" font-size="12" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">Size</text>
+<rect x="378" y="263" width="48" height="2" fill="#19f0c3"/>
+<rect x="447" y="237" width="78" height="28" rx="10" fill="#0b1220" stroke="#0b1220" stroke-width="1"/>
+<text x="486" y="251" font-size="12" fill="#8a9bb8" dominant-baseline="central" font-weight="700" text-anchor="middle">Name</text>
+<rect x="531" y="237" width="78" height="28" rx="10" fill="#0b1220" stroke="#0b1220" stroke-width="1"/>
+<text x="570" y="251" font-size="12" fill="#8a9bb8" dominant-baseline="central" font-weight="700" text-anchor="middle">Kind</text>
+<rect x="673.6" y="244" width="14" height="14" rx="3" fill="#0d1527" stroke="#1f2d4a" stroke-width="1"/>
+<text x="958" y="251" font-size="12" fill="#8a9bb8" dominant-baseline="central" text-anchor="end">Force (Steam running / missing libraries)</text>
+<rect x="30" y="280" width="920" height="62" rx="12" fill="#111a2e" stroke="#1bb69f" stroke-width="1"/>
+<rect x="48" y="301" width="20" height="20" rx="6" fill="#19f0c3" stroke="#19f0c3" stroke-width="1"/>
+<polyline points="53,311 57,315 63,307" fill="none" stroke="#04201a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="92" cy="311" r="19" fill="#272951" stroke="#5851a6" stroke-width="1"/>
+<polygon points="92,301.12 101.88,306.06 101.88,315.94 92,320.88 82.12,315.94 82.12,306.06" fill="none" stroke="#8b7bff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="82.12,306.06 92,311 101.88,306.06" fill="none" stroke="#8b7bff" stroke-width="2" stroke-linejoin="round"/>
+<line x1="92" y1="311" x2="92" y2="320.88" stroke="#8b7bff" stroke-width="2" stroke-linecap="round"/>
+<text x="122" y="294" font-size="15" fill="#e6edf7" dominant-baseline="central" font-weight="700">AppID 1000010</text>
+<text x="122" y="313" font-size="12" fill="#8a9bb8" dominant-baseline="central">Proton prefix · AppID 1000010</text>
+<rect x="122" y="325" width="606" height="8" fill="#0d1527"/>
+<rect x="122" y="325" width="606" height="8" fill="#19f0c3"/>
+<text x="930" y="300" font-size="19" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="end">18.42 GB</text>
+<rect x="884.4" y="318" width="45.6" height="18" rx="8" fill="#0e3e41" stroke="#15ad92" stroke-width="1"/>
+<text x="907.2" y="327.5" font-size="11" fill="#19f0c3" dominant-baseline="central" font-weight="700" text-anchor="middle">HIGH</text>
+<rect x="30" y="350" width="920" height="62" rx="12" fill="#111a2e" stroke="#1bb69f" stroke-width="1"/>
+<rect x="48" y="371" width="20" height="20" rx="6" fill="#19f0c3" stroke="#19f0c3" stroke-width="1"/>
+<polyline points="53,381 57,385 63,377" fill="none" stroke="#04201a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="92" cy="381" r="19" fill="#413629" stroke="#9d7437" stroke-width="1"/>
+<polygon points="92,370.13 95.26,377.74 102.87,381 95.26,384.26 92,391.87 88.74,384.26 81.13,381 88.74,377.74" fill="#ffb547"/>
+<text x="122" y="364" font-size="15" fill="#e6edf7" dominant-baseline="central" font-weight="700">AppID 1000020</text>
+<text x="122" y="383" font-size="12" fill="#8a9bb8" dominant-baseline="central">Shader cache · AppID 1000020</text>
+<rect x="122" y="395" width="606" height="8" fill="#0d1527"/>
+<rect x="122" y="395" width="364.19" height="8" fill="#19f0c3"/>
+<text x="930" y="370" font-size="19" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="end">11.07 GB</text>
+<rect x="884.4" y="388" width="45.6" height="18" rx="8" fill="#0e3e41" stroke="#15ad92" stroke-width="1"/>
+<text x="907.2" y="397.5" font-size="11" fill="#19f0c3" dominant-baseline="central" font-weight="700" text-anchor="middle">HIGH</text>
+<rect x="30" y="420" width="920" height="62" rx="12" fill="#111a2e" stroke="#1bb69f" stroke-width="1"/>
+<rect x="48" y="441" width="20" height="20" rx="6" fill="#19f0c3" stroke="#19f0c3" stroke-width="1"/>
+<polyline points="53,451 57,455 63,447" fill="none" stroke="#04201a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="92" cy="451" r="19" fill="#0e3151" stroke="#1467a6" stroke-width="1"/>
+<polygon points="82.12,445.07 90.02,445.07 92,448.04 101.88,448.04 101.88,458.9 82.12,458.9" fill="none" stroke="#1a9fff" stroke-width="2" stroke-linejoin="round"/>
+<text x="122" y="434" font-size="15" fill="#e6edf7" dominant-baseline="central" font-weight="700">Space Garden Demo</text>
+<text x="122" y="453" font-size="12" fill="#8a9bb8" dominant-baseline="central">Leftover game folder · SteamLibrary</text>
+<rect x="122" y="465" width="606" height="8" fill="#0d1527"/>
+<rect x="122" y="465" width="307.61" height="8" fill="#1a9fff"/>
+<text x="930" y="440" font-size="19" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="end">9.35 GB</text>
+<rect x="869.6" y="458" width="60.4" height="18" rx="8" fill="#0e2e4d" stroke="#1675bc" stroke-width="1"/>
+<text x="899.8" y="467.5" font-size="11" fill="#1a9fff" dominant-baseline="central" font-weight="700" text-anchor="middle">MEDIUM</text>
+<rect x="30" y="490" width="920" height="62" rx="12" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<rect x="48" y="511" width="20" height="20" rx="6" fill="#0d1527" stroke="#1f2d4a" stroke-width="1"/>
+<circle cx="92" cy="521" r="19" fill="#412949" stroke="#9d508f" stroke-width="1"/>
+<circle cx="92" cy="521" r="4.94" fill="none" stroke="#ff7ad9" stroke-width="2"/>
+<line x1="92" y1="516.06" x2="92" y2="510.63" stroke="#ff7ad9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96.94" y1="521" x2="102.37" y2="521" stroke="#ff7ad9" stroke-width="3" stroke-linecap="round"/>
+<line x1="92" y1="525.94" x2="92" y2="531.37" stroke="#ff7ad9" stroke-width="3" stroke-linecap="round"/>
+<line x1="87.06" y1="521" x2="81.63" y2="521" stroke="#ff7ad9" stroke-width="3" stroke-linecap="round"/>
+<text x="122" y="504" font-size="15" fill="#e6edf7" dominant-baseline="central" font-weight="700">AppID 1000040</text>
+<text x="122" y="523" font-size="12" fill="#8a9bb8" dominant-baseline="central">Workshop content · AppID 1000040</text>
+<rect x="122" y="535" width="606" height="8" fill="#0d1527"/>
+<rect x="122" y="535" width="223.71" height="8" fill="#ff4d6a"/>
+<text x="930" y="510" font-size="19" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="end">6.80 GB</text>
+<rect x="891.8" y="528" width="38.2" height="18" rx="8" fill="#3c1e2f" stroke="#b63b54" stroke-width="1"/>
+<text x="910.9" y="537.5" font-size="11" fill="#ff4d6a" dominant-baseline="central" font-weight="700" text-anchor="middle">LOW</text>
+<rect x="30" y="560" width="920" height="62" rx="12" fill="#111a2e" stroke="#1bb69f" stroke-width="1"/>
+<rect x="48" y="581" width="20" height="20" rx="6" fill="#19f0c3" stroke="#19f0c3" stroke-width="1"/>
+<polyline points="53,591 57,595 63,587" fill="none" stroke="#04201a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="92" cy="591" r="19" fill="#0e4344" stroke="#139782" stroke-width="1"/>
+<line x1="92" y1="581.12" x2="92" y2="594.95" stroke="#19f0c3" stroke-width="3" stroke-linecap="round"/>
+<polygon points="85.08,591 98.92,591 92,598.9" fill="#19f0c3"/>
+<line x1="82.12" y1="600.88" x2="101.88" y2="600.88" stroke="#19f0c3" stroke-width="2" stroke-linecap="round"/>
+<text x="122" y="574" font-size="15" fill="#e6edf7" dominant-baseline="central" font-weight="700">AppID 1000050</text>
+<text x="122" y="593" font-size="12" fill="#8a9bb8" dominant-baseline="central">Stale download · AppID 1000050</text>
+<rect x="122" y="605" width="606" height="8" fill="#0d1527"/>
+<rect x="122" y="605" width="71.06" height="8" fill="#1a9fff"/>
+<text x="930" y="580" font-size="19" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="end">2.16 GB</text>
+<rect x="869.6" y="598" width="60.4" height="18" rx="8" fill="#0e2e4d" stroke="#1675bc" stroke-width="1"/>
+<text x="899.8" y="607.5" font-size="11" fill="#1a9fff" dominant-baseline="central" font-weight="700" text-anchor="middle">MEDIUM</text>
+<rect x="679" y="641" width="278" height="42" rx="10" fill="#19f0c3" stroke="#19f0c3" stroke-width="1"/>
+<text x="818" y="662" font-size="13" fill="#04201a" dominant-baseline="central" font-weight="700" text-anchor="middle">Move selected to quarantine</text>
+<rect x="519" y="641" width="148" height="42" rx="10" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<text x="593" y="662" font-size="13" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">Scan</text>
+<text x="24" y="712" font-size="12" fill="#8a9bb8" dominant-baseline="central">Ready. Dry-run by default: nothing changes until you confirm.</text>
+<rect x="0" y="0" width="980" height="740" fill="#000000" opacity="0.6"/>
+<rect x="246" y="228" width="500" height="232" rx="14" fill="#000000" opacity="0.35"/>
+<rect x="240" y="220" width="500" height="232" rx="14" fill="#17233d" stroke="#1a9fff" stroke-width="2"/>
+<text x="268" y="254" font-size="19" fill="#e6edf7" dominant-baseline="central" font-weight="700">Move to quarantine?</text>
+<line x1="268" y1="278" x2="712" y2="278" stroke="#1f2d4a" stroke-width="1" stroke-linecap="round"/>
+<text x="268" y="304" font-size="14" fill="#e6edf7" dominant-baseline="central">Move 4 item(s) (41.00 GB) to the quarantine?</text>
+<text x="268" y="340" font-size="13" fill="#8a9bb8" dominant-baseline="central">This is reversible: nothing is deleted. You can restore</text>
+<text x="268" y="362" font-size="13" fill="#8a9bb8" dominant-baseline="central">them from the Restore tab.</text>
+<rect x="503" y="391" width="98" height="36" rx="10" fill="#111a2e" stroke="#1f2d4a" stroke-width="1"/>
+<text x="552" y="409" font-size="13" fill="#e6edf7" dominant-baseline="central" font-weight="700" text-anchor="middle">No</text>
+<rect x="613" y="391" width="98" height="36" rx="10" fill="#19f0c3" stroke="#19f0c3" stroke-width="1"/>
+<text x="662" y="409" font-size="13" fill="#04201a" dominant-baseline="central" font-weight="700" text-anchor="middle">Yes</text>
+</g>
+<g>
+<rect x="613.8" y="738" width="342.2" height="22" rx="11" fill="#3d2d12" stroke="#ffb547"/>
+<text x="784.9" y="749" font-size="11" font-weight="700" fill="#ffb547" text-anchor="middle" dominant-baseline="central">ILLUSTRATIVE MOCKUP · NOT A REAL SCREENSHOT</text>
+</g>
+</svg>
