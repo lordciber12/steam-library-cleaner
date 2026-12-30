@@ -1,0 +1,30 @@
+# TEMPLATE - NOT ACTIVE. This tool cannot write to .github/, so the owner must
+# copy this file to .github/workflows/tests.yml. It has NEVER been run.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unittest:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.8", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Byte-compile
+        run: python -m compileall -q src
+      - name: Build zipapp and smoke test
+        run: |
+          python scripts/build_zipapp.py
+          python dist/steam-library-cleaner.pyz --version

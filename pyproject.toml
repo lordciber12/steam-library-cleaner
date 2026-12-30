@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steam-library-cleaner"
+version = "0.1.0"
+description = "Find leftovers Steam never deletes (Proton prefixes, shader caches, old game folders) and move them to a restorable quarantine. Dry-run by default."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Anthony Atencio / Elementx Corporation" }]
+keywords = ["steam", "proton", "cleanup", "linux", "windows"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.scripts]
+steam-library-cleaner = "steam_library_cleaner.cli:main"
+slc = "steam_library_cleaner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
