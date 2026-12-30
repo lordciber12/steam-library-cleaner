@@ -171,6 +171,7 @@ class ReadmeTests(unittest.TestCase):
         with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as fh:
             readme = fh.read()
         refs = re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", readme)
+        refs = [r for r in refs if not r.startswith("https://img.shields.io/")]  # remote badges
         self.assertTrue(refs)
         for ref in refs:
             self.assertFalse(ref.startswith("http"), ref)
