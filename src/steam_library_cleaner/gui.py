@@ -47,6 +47,33 @@ KIND_COLOR = {
 }
 FONT_FAMILIES = ("Segoe UI", "Cantarell", "DejaVu Sans", "Helvetica", "Arial")
 FRAME_MS = 16
+ICON_NAME = "icon.png"
+
+
+def find_icon(search_dirs=None):
+    """Path of ``assets/icon.png`` if it exists (source checkout), else None."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    dirs = search_dirs if search_dirs is not None else (
+        os.path.join(here, "..", "..", "assets"), os.path.join(here, "assets"))
+    for d in dirs:
+        path = os.path.normpath(os.path.join(d, ICON_NAME))
+        if os.path.isfile(path):
+            return path
+    return None
+
+
+def apply_window_icon(root, search_dirs=None):
+    """Use the project icon for the window when available; never fail without it."""
+    path = find_icon(search_dirs)
+    if not path:
+        return False
+    try:
+        img = tk.PhotoImage(master=root, file=path)
+        root.iconphoto(True, img)
+        root._slc_icon = img  # keep a reference so it is not garbage collected
+        return True
+    except Exception:  # missing/unsupported image or window manager: keep the default
+        return False
 
 
 def animations_disabled(flag=False, environ=None):
@@ -521,6 +548,7 @@ class App(object):
         self.batch_rows = []
         self._poll_job = None
         root.title("Steam Library Cleaner")
+        apply_window_icon(root)
         root.configure(bg=BG)
         root.geometry("980x740")
         root.minsize(780, 560)

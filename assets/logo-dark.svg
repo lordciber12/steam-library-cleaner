@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t d">
+  <title id="t">Steam Library Cleaner logo</title>
+  <desc id="d">A broom sweeping a drive with steam vents, with sparkles. Original artwork.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#0b1220" stroke="#1f2d4a" stroke-width="4"/>
+  <g fill="none" stroke="#1a9fff" stroke-width="7" stroke-linecap="round" opacity="0.75">
+    <path d="M76 112 C64 98 88 90 76 74 C68 64 76 56 80 52"/>
+    <path d="M118 112 C106 98 130 90 118 74"/>
+  </g>
+  <rect x="36" y="118" width="184" height="86" rx="22" fill="#17233d" stroke="#1a9fff" stroke-width="6"/>
+  <g stroke="#2b4068" stroke-width="7" stroke-linecap="round">
+    <line x1="60" y1="182" x2="112" y2="182"/>
+    <line x1="60" y1="164" x2="96" y2="164"/>
+  </g>
+  <circle cx="198" cy="186" r="7" fill="#19f0c3"/>
+  <g transform="translate(150 104) rotate(34)">
+    <rect x="-5" y="-84" width="10" height="84" rx="5" fill="#19f0c3"/>
+    <rect x="-17" y="-4" width="34" height="18" rx="6" fill="#19f0c3"/>
+    <path d="M-17 14 H17 L30 62 H-30 Z" fill="#ffb547"/>
+    <g stroke="#0b1220" stroke-width="3" stroke-linecap="round" opacity="0.7">
+      <line x1="-8" y1="20" x2="-13" y2="56"/><line x1="0" y1="20" x2="0" y2="56"/><line x1="8" y1="20" x2="13" y2="56"/>
+    </g>
+  </g>
+  <path d="M196 44 L203 62 L221 69 L203 76 L196 94 L189 76 L171 69 L189 62 Z" fill="#19f0c3"/>
+  <path d="M104 36 L108 47 L119 51 L108 55 L104 66 L100 55 L89 51 L100 47 Z" fill="#ffb547"/>
+  <path d="M226 104 L229 111 L236 114 L229 117 L226 124 L223 117 L216 114 L223 111 Z" fill="#ffb547"/>
+</svg>

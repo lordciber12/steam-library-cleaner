@@ -1,8 +1,22 @@
 # Steam Library Cleaner
 
-[Español](#español) · [English](#english)
+<p align="center">
+  <img src="assets/banner.svg" alt="Steam Library Cleaner: Reclaim space safely. Nothing is ever deleted. / Recupera espacio con seguridad. Nunca se borra nada." width="100%">
+</p>
 
-> **Estado / Status:** v0.1.0 — CORE + CLI. Probado solo con árboles sintéticos en un sandbox Linux; **no** probado en Windows real ni con Steam/Proton reales; el CI no se ha ejecutado. / Tested only on synthetic trees in a Linux sandbox; **not** on real Windows, **not** with real Steam/Proton; CI has not run.
+<p align="center">
+  <code>License: MIT</code> ·
+  <code>Python 3.8+</code> ·
+  <code>Dependencies: none (stdlib only)</code> ·
+  <code>Network: none</code> ·
+  <code>Telemetry: none</code> ·
+  <code>Price: free</code> ·
+  <code>Status: 0.2.0 unreleased (alpha)</code>
+</p>
+
+<p align="center"><a href="#español">Español</a> · <a href="#english">English</a></p>
+
+> **Estado / Status:** v0.2.0 sin publicar (CORE + CLI + GUI). Probado solo con árboles sintéticos en un sandbox Linux; **no** probado en Windows real ni con Steam/Proton reales; el CI no se ha ejecutado. Proyecto **no oficial, sin relación con Valve**. / v0.2.0 unreleased (CORE + CLI + GUI). Tested only on synthetic trees in a Linux sandbox; **not** on real Windows, **not** with real Steam/Proton; CI has not run. **Unofficial project, not affiliated with Valve.**
 
 ---
 
@@ -13,6 +27,23 @@ Steam nunca borra algunos restos: prefijos de Proton (`compatdata`) de juegos de
 
 Esta herramienta, **gratuita y de código abierto (MIT)**, los encuentra y los mueve a una **cuarentena restaurable**. Solo usa la biblioteca estándar de Python (3.8+), no tiene telemetría y no usa la red.
 
+### Recorrido visual
+> **Mockups ilustrativos, no capturas reales.** Las imágenes siguientes son dibujos SVG generados por [`scripts/make_mockups.py`](scripts/make_mockups.py) con datos de ejemplo inventados. Reutilizan la paleta, los iconos y las etiquetas de la GUI real, pero **no son capturas de pantalla** y el aspecto real puede diferir. No hay captura real de la GUI: el entorno donde se desarrolló no tiene `tkinter`.
+
+**1. Escaneo:** tarjeta con el total recuperable en GB, una fila por hallazgo con icono, barra de GB coloreada e insignia de confianza (alta / media / baja). Las filas de confianza baja empiezan sin marcar.
+
+![Mockup ilustrativo de la pantalla principal con los resultados del escaneo](docs/images/mockup-main-es.svg)
+
+**2. Confirmación:** antes de mover nada se avisa de que es reversible y de que no se borra nada.
+
+![Mockup ilustrativo del diálogo de confirmación de cuarentena](docs/images/mockup-quarantine-es.svg)
+
+**3. Restaurar:** cada operación crea un lote que se puede devolver a sus ubicaciones originales.
+
+![Mockup ilustrativo de la pestaña Restaurar](docs/images/mockup-restore-es.svg)
+
+*(mockups ilustrativos, no capturas reales. Versión en inglés: [main](docs/images/mockup-main-en.svg) · [cuarentena](docs/images/mockup-quarantine-en.svg) · [restaurar](docs/images/mockup-restore-en.svg).)*
+
 ### Instalación
 ```bash
 # con pip desde GitHub
@@ -22,7 +53,7 @@ PYTHONPATH=src python -m steam_library_cleaner --help
 # o un único archivo ejecutable
 python scripts/build_zipapp.py && python dist/steam-library-cleaner.pyz --version
 ```
-Comandos instalados: `steam-library-cleaner`, `slc` y `slc-gui`.
+Comandos instalados: `steam-library-cleaner`, `slc` y `slc-gui`. El icono de ventana (`assets/icon.png`) solo está disponible al ejecutar desde un clon del repositorio.
 
 ### Uso
 ```bash
@@ -62,7 +93,7 @@ No borra definitivamente, no desinstala juegos, no toca partidas guardadas/`user
 - **¿Funciona con Flatpak/Snap?** Busca en las rutas habituales de Linux (incluidas Flatpak y Snap); usa `--steam-root` si la tuya es distinta.
 
 ### GUI
-Interfaz gráfica oscura (solo `tkinter`, sin dependencias, sin imágenes, sin red): tarjeta con el total recuperable en GB (contador animado), una fila por hallazgo con icono, barra de GB relativa al mayor, insignia de confianza y casilla; botones *Escanear* y *Mover selección a cuarentena* (con un diálogo que dice que es reversible y que no se borra nada), pestaña *Restaurar* y botón EN/ES.
+Interfaz gráfica oscura (solo `tkinter`, sin dependencias, sin red; usa `assets/icon.png` como icono de ventana si existe, y si no, el icono por defecto): tarjeta con el total recuperable en GB (contador animado), una fila por hallazgo con icono, barra de GB relativa al mayor, insignia de confianza y casilla; botones *Escanear* y *Mover selección a cuarentena* (con un diálogo que dice que es reversible y que no se borra nada), pestaña *Restaurar* y botón EN/ES.
 ```bash
 slc --gui                 # o: steam-library-cleaner --gui
 slc-gui                   # comando instalado
@@ -70,16 +101,16 @@ python -m steam_library_cleaner.gui
 slc-gui --no-animations   # o SLC_NO_ANIMATIONS=1
 ```
 Acepta `--steam-root`, `--library`, `--quarantine-dir` y `--lang`. Las casillas de confianza baja empiezan **desmarcadas**; los hallazgos que requieren `--force` quedan bloqueados salvo que marques «Forzar». Mismas reglas de seguridad que la CLI: solo cuarentena (nunca borra), validación de rutas y rechazo si Steam está en ejecución (salvo «Forzar»). Si falta `tkinter` (en Debian/Ubuntu: paquete `python3-tk`) se muestra un mensaje claro y la CLI sigue funcionando.
-**Límites honestos:** la GUI **no** se ha verificado en Windows real ni con Steam real; solo con árboles sintéticos en Linux (pruebas unitarias del controlador y una prueba de humo bajo un servidor X virtual). El aspecto visual no se ha revisado en pantallas/escalados reales. Logotipo, capturas y mockups llegarán en una entrega posterior.
+**Límites honestos:** la GUI **no** se ha verificado en Windows real ni con Steam real; solo con árboles sintéticos en Linux (pruebas unitarias del controlador y una prueba de humo bajo un servidor X virtual). El aspecto visual no se ha revisado en pantallas/escalados reales. Las imágenes de este README son mockups ilustrativos, no capturas reales.
 
 ### Limitaciones honestas
-Probado únicamente con árboles de Steam sintéticos en un sandbox Linux. **No** se ha probado en Windows real (registro, `tasklist`) ni con Steam/Proton reales. El CI (plantilla en `ci/github-workflows/tests.yml`) no se ha ejecutado. La instalación con `pip` desde `pyproject.toml` no se ha verificado en esta entrega. Empieza siempre con el informe y haz copia de lo importante.
+Probado únicamente con árboles de Steam sintéticos en un sandbox Linux. **No** se ha probado en Windows real (registro, `tasklist`) ni con Steam/Proton reales. El CI (plantilla en `ci/github-workflows/tests.yml`) no se ha ejecutado. La instalación con `pip` desde `pyproject.toml` no se ha verificado en esta entrega. La GUI y la CLI solo se han probado con árboles sintéticos en Linux. Este proyecto es **no oficial y no está afiliado a Valve**; «Steam» y otros nombres pertenecen a sus propietarios, y el logotipo es una obra original. Empieza siempre con el informe y haz copia de lo importante.
 
 ### Desarrollo
-`python -m unittest discover -s tests -v` — más detalles en [CONTRIBUTING.md](CONTRIBUTING.md) y [docs/how-it-works.md](docs/how-it-works.md).
+`python -m unittest discover -s tests -v` — regenerar recursos: `python scripts/make_assets.py` (icono PNG) y `python scripts/make_mockups.py` (mockups SVG); ambos solo usan la biblioteca estándar. Más detalles en [CONTRIBUTING.md](CONTRIBUTING.md) y [docs/how-it-works.md](docs/how-it-works.md).
 
 ### Apoya el proyecto
-Marcador de posición: el propietario podrá añadir aquí un enlace de donación más adelante.
+Marcador de posición: el propietario podrá añadir aquí un enlace de donación más adelante. Todo lo de este repositorio es gratuito; no se cobra nada. La hoja de ruta ("Pro") es solo texto: ver [ROADMAP.md](ROADMAP.md).
 
 ---
 
@@ -90,6 +121,23 @@ Steam never removes some leftovers: Proton prefixes (`compatdata`) of uninstalle
 
 This **free, open-source (MIT)** tool finds them and moves them to a **restorable quarantine**. Python 3.8+ standard library only, no telemetry, no network access.
 
+### Visual tour
+> **Illustrative mockups, not real screenshots.** The images below are SVG drawings generated by [`scripts/make_mockups.py`](scripts/make_mockups.py) from invented example data. They reuse the palette, icons and labels of the real GUI, but they are **not screenshots** and the real look may differ. There is no real GUI screenshot: the environment where this was developed has no `tkinter`.
+
+**1. Scan:** a hero card with the total reclaimable GB, one row per finding with an icon, a coloured GB bar and a confidence badge (high / medium / low). Low-confidence rows start unchecked.
+
+![Illustrative mockup of the main screen with scan results](docs/images/mockup-main-en.svg)
+
+**2. Confirm:** before anything moves, the dialog says it is reversible and that nothing is deleted.
+
+![Illustrative mockup of the quarantine confirmation dialog](docs/images/mockup-quarantine-en.svg)
+
+**3. Restore:** every run creates a batch that can be put back in its original locations.
+
+![Illustrative mockup of the Restore tab](docs/images/mockup-restore-en.svg)
+
+*(illustrative mockups, not real screenshots. Spanish versions: [main](docs/images/mockup-main-es.svg) · [quarantine](docs/images/mockup-quarantine-es.svg) · [restore](docs/images/mockup-restore-es.svg).)*
+
 ### Install
 ```bash
 # with pip from GitHub
@@ -99,7 +147,7 @@ PYTHONPATH=src python -m steam_library_cleaner --help
 # or a single-file executable archive
 python scripts/build_zipapp.py && python dist/steam-library-cleaner.pyz --version
 ```
-Installed commands: `steam-library-cleaner` and `slc`.
+Installed commands: `steam-library-cleaner`, `slc` and `slc-gui`. The window icon (`assets/icon.png`) is only available when running from a repository clone.
 
 ### Usage
 ```bash
@@ -139,7 +187,7 @@ It does not delete permanently, uninstall games, touch save games/`userdata`, re
 - **Flatpak/Snap?** Common Linux locations (including Flatpak and Snap) are searched; use `--steam-root` for anything else.
 
 ### GUI
-Dark, gaming-style graphical interface (`tkinter` only: no dependencies, no image files, no network): a hero card with the total reclaimable GB (animated count-up), one row per finding with an icon, a GB bar relative to the largest finding, a confidence badge and a checkbox; *Scan* and *Move selected to quarantine* buttons (with a dialog saying it is reversible and nothing is deleted), a *Restore* tab and an EN/ES toggle.
+Dark, gaming-style graphical interface (`tkinter` only: no dependencies, no network; uses `assets/icon.png` as the window icon when present, otherwise the default icon): a hero card with the total reclaimable GB (animated count-up), one row per finding with an icon, a GB bar relative to the largest finding, a confidence badge and a checkbox; *Scan* and *Move selected to quarantine* buttons (with a dialog saying it is reversible and nothing is deleted), a *Restore* tab and an EN/ES toggle.
 ```bash
 slc --gui                 # or: steam-library-cleaner --gui
 slc-gui                   # installed command
@@ -147,16 +195,16 @@ python -m steam_library_cleaner.gui
 slc-gui --no-animations   # or SLC_NO_ANIMATIONS=1
 ```
 It accepts `--steam-root`, `--library`, `--quarantine-dir` and `--lang`. Low-confidence rows start **unchecked**; findings that need `--force` are locked unless you tick "Force". Same safety rules as the CLI: quarantine only (never deletes), path validation, and refusal while Steam is running (unless "Force"). If `tkinter` is missing (Debian/Ubuntu: the `python3-tk` package) a clear message is shown and the CLI keeps working.
-**Honest limits:** the GUI has **not** been verified on real Windows or with real Steam; only on synthetic trees on Linux (controller unit tests and a smoke test under a virtual X server). The visual look has not been reviewed on real screens/scaling. Logo, screenshots and mockups come in a later release.
+**Honest limits:** the GUI has **not** been verified on real Windows or with real Steam; only on synthetic trees on Linux (controller unit tests and a smoke test under a virtual X server). The visual look has not been reviewed on real screens/scaling. The images in this README are illustrative mockups, not real screenshots.
 
 ### Honest limitations
-Tested only on synthetic Steam trees in a Linux sandbox. **Not** tested on real Windows (registry, `tasklist`) or with real Steam/Proton. CI (template in `ci/github-workflows/tests.yml`) has not run. Installing via `pip` from `pyproject.toml` was not verified in this delivery. Start with the report and back up anything important.
+Tested only on synthetic Steam trees in a Linux sandbox. **Not** tested on real Windows (registry, `tasklist`) or with real Steam/Proton. CI (template in `ci/github-workflows/tests.yml`) has not run. Installing via `pip` from `pyproject.toml` was not verified in this delivery. The GUI and CLI were only tested on synthetic trees on Linux. This project is **unofficial and not affiliated with Valve**; "Steam" and other names belong to their owners, and the logo is original artwork. Start with the report and back up anything important.
 
 ### Development
-`python -m unittest discover -s tests -v` — see [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/how-it-works.md](docs/how-it-works.md).
+`python -m unittest discover -s tests -v` — regenerate assets: `python scripts/make_assets.py` (PNG icon) and `python scripts/make_mockups.py` (SVG mockups); both are stdlib only. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/how-it-works.md](docs/how-it-works.md).
 
 ### Support the project
-Placeholder: the owner may add a donation link here later.
+Placeholder: the owner may add a donation link here later. Everything in this repository is free; nothing is charged. The "Pro" roadmap is text only: see [ROADMAP.md](ROADMAP.md).
 
 ---
 MIT License — Copyright (c) 2026 Anthony Atencio / Elementx Corporation
