@@ -2,7 +2,7 @@
 
 ## Core — free, MIT, forever
 - Scan, quarantine, restore, CLI: **done in 0.1.0** (see CHANGELOG).
-- GUI: **planned**, a separate later task (not part of 0.1.0).
+- GUI: **first version in 0.2.0 (unreleased)**; logo, banner, icon and illustrative mockups added in part 2b. A real GUI screenshot is still missing (needs a machine with `tkinter`).
 - Verification on real Windows and real Steam/Proton installs, and CI runs (the workflow template is in `ci/github-workflows/`).
 
 ## "Pro" ideas (roadmap text only)

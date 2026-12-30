@@ -33,6 +33,8 @@ def build_parser():
         prog="steam-library-cleaner",
         description="Find leftovers Steam never deletes and move them to a restorable "
                     "quarantine. Default is report-only (dry-run). Never deletes.")
+    parser.add_argument("--gui", action="store_true",
+                        help="open the graphical interface (same as the slc-gui command)")
     sub = parser.add_subparsers(dest="command")
     p = sub.add_parser("scan", help="report leftovers (default command)")
     _common(p)
@@ -268,6 +270,9 @@ def cmd_restore(args, out):
 def main(argv=None, out=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     out = out or sys.stdout
+    if "--gui" in argv:
+        from . import gui  # lazy: tkinter is optional
+        return gui.main(argv)
     if not any(a in COMMANDS for a in argv) and not any(a in ("-h", "--help") for a in argv):
         argv = ["scan"] + argv
     parser = build_parser()

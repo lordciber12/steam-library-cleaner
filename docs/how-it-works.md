@@ -20,3 +20,8 @@
 7. **Output** (`report.py`): table (sorted by size descending), `--json`, `--csv`, optional `--output FILE`. Messages in English/Spanish (`i18n.py`).
 
 There is no purge command by design: the tool never deletes your data permanently.
+
+## Branding assets (not part of the runtime)
+- `assets/logo.svg`, `assets/logo-dark.svg`, `assets/banner.svg`: hand-written original SVG.
+- `scripts/make_assets.py` rasterises the same design into `assets/icon.png` (zlib/struct, no image libraries). `gui.py` uses it as the window icon if the file exists next to the source tree; otherwise nothing changes.
+- `scripts/make_mockups.py` draws illustrative SVG mockups into `docs/images/` from invented data, reusing the palette and strings of `gui.py`/`i18n.py`. They are not screenshots. `tests/test_branding.py` checks that the committed files match what the scripts generate.
